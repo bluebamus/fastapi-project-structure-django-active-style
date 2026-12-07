@@ -135,5 +135,5 @@ uv run python -m scripts.review_gate                  # 전체(mysql 제외)
 uv run python -m scripts.review_gate --group static docs
 ```
 
-CI(`.github/workflows/ci.yml`)는 push·PR·주 1회 일정에 `uv sync --locked` 뒤 `--group static structure supply docs
+CI(`.github/workflows/ci.yml`)는 push·PR·수동 실행(`workflow_dispatch`)에 `uv sync --locked` 뒤 `--group static structure supply docs
 files deps` 와 `--group tests` 를, 별도 `mysql` 잡에서 `--group mysql` 을 실행합니다. 의존성을 바꾸면 `uv lock` 으로 `uv.lock` 을 함께 갱신합니다.

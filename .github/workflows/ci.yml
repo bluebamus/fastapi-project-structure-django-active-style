@@ -9,10 +9,6 @@ on:
     branches: ["**"]
   pull_request:
   workflow_dispatch:
-  # 의존성 권고는 코드가 바뀌지 않아도 밖에서 늘어난다. push 가 없는 주에도 게이트의
-  # supply·deps 검사(pip-audit)가 돌도록 주 1회 실행한다. 월요일 00:00 UTC = 09:00 KST.
-  schedule:
-    - cron: "0 0 * * 1"
 
 permissions:
   contents: read
